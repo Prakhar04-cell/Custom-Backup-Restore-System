@@ -1,0 +1,6 @@
+backups/full/*.tar.gz
+backups/full/*.sha256
+backups/incremental/*.tar.gz
+backups/incremental/*.sha256
+backups/snapshot.snar
+logs/*.log
