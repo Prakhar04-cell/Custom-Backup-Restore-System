@@ -1,0 +1,4 @@
+*.sh linguist-detectable=true
+*.sh linguist-language=Shell
+documentation/* linguist-documentation
+screenshots/* linguist-vendored
